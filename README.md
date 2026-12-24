@@ -5,7 +5,6 @@
 
 <h1>
    <p align="center">
-     <a href="https://www.digitalocean.com/"><img src="https://github.com/dariogriffo/doctl-debian/blob/main/doctl-logo.svg" alt="DigitalOcean Logo" width="260" style="margin-right: 20px"></a>
      <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/doctl-debian/blob/main/debian-logo.png" alt="Debian Logo" width="104" style="margin-left: 20px"></a>
      <br>doctl for Debian
    </p>
