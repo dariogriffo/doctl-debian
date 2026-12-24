@@ -1,0 +1,24 @@
+Source: doctl
+Section: admin
+Priority: optional
+Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Homepage: https://docs.digitalocean.com/reference/doctl/
+Package: doctl
+Version: DOCTL_VERSION-BUILD_VERSION~griffo
+Architecture: SUPPORTED_ARCHITECTURES
+Depends: ca-certificates
+Suggests: xdg-utils, openssh-client, docker.io | docker-ce
+Description: command-line interface for the DigitalOcean API
+ doctl is the official command-line tool for DigitalOcean. It creates,
+ configures and destroys Droplets, Kubernetes clusters, App Platform apps,
+ managed databases, load balancers, firewalls, volumes, Spaces keys,
+ container registries, domains and DNS records, and covers most of what the
+ control panel can do. It also saves kubeconfig credentials for DOKS
+ clusters, logs Docker in to the container registry, opens SSH sessions to
+ Droplets and deploys serverless functions.
+ .
+ Bash, zsh and fish completions are included.
+ .
+ Updates come through apt: doctl has no self-updater. A bare "doctl" asks
+ GitHub at most once a day whether a newer release exists and prints a
+ notice; set DOCTL_NO_UPDATE_CHECK=1 to skip that lookup.

@@ -1,0 +1,26 @@
+doctl (FULL_VERSION) stable; urgency=low
+
+  ## v2.20.0 (2026-12-21)
+
+  - Keep `doctl apps dev build` paths inside the workspace. (#2214)
+  - `microvm create` gains `--image-mount` and `--privileged`. (#2215, #2211)
+  - Support for the new resource limits endpoint. (#2216)
+  - `auth` replaces config.yaml atomically, so concurrent doctl calls keep
+    the token. (#2201)
+  - godo bumped to v1.259.0 for App Platform Insights logs. (#2213)
+  - `harness-runtime update` gains `--effort`. (#2209)
+
+  ## v2.19.0 (2026-12-17)
+
+  - `microvm`: prepare a checkpoint from an image. (#2199)
+  - `nfs get` shows the host and mount path; NFS actions are waited on by
+    UUID. (#2202, #2204)
+
+  ## v2.18.0 (2026-12-14)
+
+  - Core `action-gateway` commands (data plane, tools, endpoints,
+    connections, credentials, mcp). (#2196)
+  - Corrected `droplet-action enable-private-networking` help. (#2169)
+
+  Older entries have been trimmed. The complete upstream changelog lives at
+  https://github.com/digitalocean/doctl/releases
